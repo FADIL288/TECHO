@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TECHO - Official Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: #172554;
+            padding: 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: white;
+            font-size: 28px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        /* Home Section */
+        .home {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(120deg, #2563eb, #06b6d4);
+            color: white;
+        }
+
+        .home h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .home p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #2563eb;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #172554;
+            color: white;
+        }
+
+        /* Content Sections */
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #172554;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+            color: #2563eb;
+        }
+
+        .card a {
+            display: inline-block;
+            margin-top: 15px;
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        .card a:hover {
+            color: #06b6d4;
+            text-decoration: underline;
+        }
+
+        /* Contact */
+        #contact a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .home h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>TECHO</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home -->
+    <div class="home" id="home">
+        <h1>Welcome to TECHO</h1>
+        <p>Explore Technology, Innovation and Creativity!</p>
+        <a href="#about" class="btn">Explore More</a>
+    </div>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About TECHO</h2>
+        <p>
+            TECHO is a modern technology-based website.
+            Our goal is to explore new technologies,
+            improve knowledge and develop creative ideas.
+        </p>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h2>Our Services</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Learn about modern webpage designing.</p>
+                <a href="https://www.w3schools.com/html/">
+                    Learn More
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>HTML Tutorial</h3>
+                <p>Understand HTML tags and elements.</p>
+                <a href="https://www.w3schools.com/html/">
+                    Visit Tutorial
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>CSS Tutorial</h3>
+                <p>Learn how to style your webpage.</p>
+                <a href="https://www.w3schools.com/css/">
+                    Learn CSS
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact TECHO</h2>
+        <p>Email: tamilazhahik@gmail.com</p>
+        <p>Phone: 8248807553</p>
+
+        <a href="mailto: tamilazhahi k@gmail.com">
+            Send Email
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 TECHO. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
